@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6j0013/v1
+canonical_location: https://kanripo.org/bkk/KR6j0013/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 青龍寺軌記
+  identifiers:
+    alt_id:
+    - T18n0855
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0855.xml
+    old_id: T18n0855
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0013_000.yaml, hash: 'sha256:5b8ff9ca128a55de3abf713825f9af6cf12965ff2be314a8df873e1c9bf265eb'}
+  - {seq: 1, filename: KR6j0013_001.yaml, hash: 'sha256:6e10ae031cc7323d6c66f9d5932ba47029975631e1d5b6af818c6a6eefd79ac6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0013_001.markers.yaml, hash: 'sha256:35579f700f4e466de3826372349dc5063927fabf5e6c305c99b3056a152a1d16'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0013_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3353
+  label: 青龍寺軌記
+  type: juan
+  level: 1
+hash: sha256:d7e23f962192dc7696f2d1146832176b0e371f4b76ace2a4885cfdd3f2ba1a7b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

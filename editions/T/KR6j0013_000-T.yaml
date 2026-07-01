@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0013/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 青龍寺軌記
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T18/T18n0855.xml
+    old_id: T18n0855
+hash: sha256:5b8ff9ca128a55de3abf713825f9af6cf12965ff2be314a8df873e1c9bf265eb
