@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0013_000.yaml, hash: 'sha256:5b8ff9ca128a55de3abf713825f9af6cf12965ff2be314a8df873e1c9bf265eb'}
-  - {seq: 1, filename: KR6j0013_001.yaml, hash: 'sha256:6e10ae031cc7323d6c66f9d5932ba47029975631e1d5b6af818c6a6eefd79ac6'}
+  - {seq: 1, filename: KR6j0013_001.yaml, hash: 'sha256:d4329facefb3dbc71e107424bc44b1d42562c106d2f1fdd573f8f08a21c11d78'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0013_001.markers.yaml, hash: 'sha256:35579f700f4e466de3826372349dc5063927fabf5e6c305c99b3056a152a1d16'}
+  - {seq: 0, role: markers, filename: assets/KR6j0013_000.markers.yaml, hash: 'sha256:c42ca5c2db1878362205bccaa59e252f58afc15c008f180865e719871be4341c'}
+  - {seq: 1, role: markers, filename: assets/KR6j0013_001.markers.yaml, hash: 'sha256:8de3c2e88cf0718bde3cdcb4902fe00517687bbc2aeb99955d9ef386b2e016a9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 青龍寺軌記
   type: juan
   level: 1
-hash: sha256:d7e23f962192dc7696f2d1146832176b0e371f4b76ace2a4885cfdd3f2ba1a7b
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:9e1b39ea6c5eeabe81cdca2ce8dc55ada933028bfd1c5524b56ae1e644adf3ee
