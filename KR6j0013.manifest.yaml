@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0013/v1
 canonical_location: https://kanripo.org/bkk/KR6j0013/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 青龍寺軌記
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0013_000.yaml, hash: 'sha256:5b8ff9ca128a55de3abf713825f9af6cf12965ff2be314a8df873e1c9bf265eb'}
-  - {seq: 1, filename: KR6j0013_001.yaml, hash: 'sha256:d4329facefb3dbc71e107424bc44b1d42562c106d2f1fdd573f8f08a21c11d78'}
+  - {seq: 1, filename: KR6j0013_001.yaml, hash: 'sha256:f923cc25636125328c10d92c309268c8cd336d3338dca45b8ecb1f00a49744c5'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0013_000.markers.yaml, hash: 'sha256:c42ca5c2db1878362205bccaa59e252f58afc15c008f180865e719871be4341c'}
-  - {seq: 1, role: markers, filename: assets/KR6j0013_001.markers.yaml, hash: 'sha256:8de3c2e88cf0718bde3cdcb4902fe00517687bbc2aeb99955d9ef386b2e016a9'}
+  - {seq: 1, role: markers, filename: assets/KR6j0013_001.markers.yaml, hash: 'sha256:567b1cef58a67e4ad4754b496d529195ab79a16802518f316a5c5591aae85437'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 青龍寺軌記
   type: juan
   level: 1
-hash: sha256:9e1b39ea6c5eeabe81cdca2ce8dc55ada933028bfd1c5524b56ae1e644adf3ee
+hash: sha256:9e533af9eb0924722e24f1dbef74977e904c81ab5378ef2c34309cc41d279265
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
